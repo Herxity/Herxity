@@ -15,9 +15,8 @@ I like making systems built on LLMs safe, observable, and fast, from agent archi
 ## Writing & Research
 
 - **KAIRI on Medium:** Deep dives on FlashAttention and linear attention.
-- **Kernels from scratch:** CUDA and Triton ([CUDA Mandelbrot](https://github.com/Herxity/CUDA-Parallel-Mandelbrot-Project)).
-- **Craftax RL agent** (private, in progress): A game-agnostic agent for the Craftax 1M-step benchmark that reasons with chain-of-thought in embedding space and has no hand-coded game knowledge.
 
+  
 ## Side Projects
 
 - **[LoreAdapter](https://github.com/Herxity/LoreAdapter):** Takes worldbuilding and character concepts and turns them into playable NPCs, using synthetic data generation and LoRA fine-tuning.
