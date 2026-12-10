@@ -1,37 +1,54 @@
 # Hey, I'm Ruben 👋
 
-Software Engineer at **T-Mobile** working on agentic AI and ML orchestration for telecom network operations. I build systems that make sense of millions of rows of alarm data, syslogs, configs, and topology to network chaos into something that makes just the *sliiiiiightest* bit of sense.
+AI Engineer II at **American Express** (Cyber Analytics · Emerging Technologies), building agentic AI for information security and governance. Part-time **MS in AI at UT Austin** (2026–2028); BS in ECE from **Rutgers**.
 
-## What I'm Working On
+I like making systems built on LLMs safe, observable, and fast, from agent architectures down to the GPU kernels underneath them.
 
-**At work** — Designing AI pipelines for discovering patterns that rule-based systems miss. Think LLMs acting like NOC technicians, failure mode classification from raw syslogs, and inferring remediation steps at scale.
+📍 New Jersey / NYC
 
-**Side projects** — Built LoRAdapter, a PoC for an E2E pipeline for writers to go from workdbuilding and character concepts to an interactive NPC they can toss into a video game.
+## Previously
 
-**For fun** — Catching up on reading the Cosmere, gaming, and some amateur game dev.
+- **T-Mobile:** Owned **Einstein**, the NOC's agentic AI platform (MCP tools, Prefect orchestration, hybrid RAG that raised context precision by 86%). Built a proof-of-concept alarm-correlation pipeline: 0.97 F1 with about a 57% prompt reduction.
+- **Delta Air Lines:** A voice-driven agentic assistant.
+- **New York Yankees:** A YOLOv8 pipeline that extracts swings from game video.
+
+## Writing & Research
+
+- **KAIRI on Medium:** Deep dives on FlashAttention and linear attention.
+- **Kernels from scratch:** CUDA and Triton ([CUDA Mandelbrot](https://github.com/Herxity/CUDA-Parallel-Mandelbrot-Project)).
+- **Craftax RL agent** (private, in progress): A game-agnostic agent for the Craftax 1M-step benchmark that reasons with chain-of-thought in embedding space and has no hand-coded game knowledge.
+
+## Side Projects
+
+- **[LoreAdapter](https://github.com/Herxity/LoreAdapter):** Takes worldbuilding and character concepts and turns them into playable NPCs, using synthetic data generation and LoRA fine-tuning.
+- **Homelab:** A Raspberry Pi 5 NAS, Docker, Tailscale, and a GPU box for running AI locally.
+
+## Currently Exploring
+
+- How errors propagate through multi-agent systems
+- Efficient attention architectures (DeltaNet, linear attention)
+- Local, private AI assistants
 
 ## Tech & Tools
 
 ```
-Languages:      Python · C++ · JavaScript · SQL · Rust
-AI/ML:          PyTorch · Transformers · LLM Orchestration tools(LangChain etc) · RAG · CNNs(YOLOv8) · Graph Neural Networks 
-Cloud & Infra:  AWS · Azure · Docker · Vercel · Supabase
-Low Level:      CUDA 
-Frontend:       React · Next.js · Tailwind
+Languages:     Python · SQL · C++ · CUDA / Triton
+AI/ML:         PyTorch · Transformers · PEFT / LoRA
+Agents & LLMs: LangGraph · MCP · RAG · LLM evals (MLflow, Langfuse)
+Infra:         Docker · Kubernetes · Prefect · Azure · AWS
+Frontend:      React · Next.js
 ```
 
-## Currently Exploring
-- Multi-agent systems and AI coding assistants (Claude Code, Copilot)
-- Low level programming in Rust
+## For Fun
+
+Reading the Cosmere, building my game *Crest Requiem of Gray*, D&D, and chess.
 
 ## Let's Connect
 
-I'm interested in conversations about agentic AI, telecom ML applications, creative worldbuilding, or anything at the intersection of engineering and storytelling.
-
-📍 Sammamish, WA
+I'm always up for talking about agent governance, efficient attention, local AI, or anything where engineering meets storytelling.
 
 ---
 
 > "Of all the things, I liked books the best."
-
-~ Nikola Tesla*
+>
+> ~ Nikola Tesla
